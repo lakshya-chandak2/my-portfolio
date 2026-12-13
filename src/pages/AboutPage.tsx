@@ -1,9 +1,9 @@
-import { Compass, GraduationCap, Layers, ShieldCheck, Target, User } from 'lucide-react';
+import { Compass, GraduationCap, Layers, Target, User } from 'lucide-react';
 import { PageHeader } from '../components/PageHeader';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
 
 export function AboutPage() {
-  const { about, identity } = PORTFOLIO_DATA;
+  const { about } = PORTFOLIO_DATA;
 
   return (
     <>

@@ -1,4 +1,3 @@
-import { FolderGit2 } from 'lucide-react';
 import { PageHeader } from '../components/PageHeader';
 import { PORTFOLIO_DATA, ProjectItem } from '../data/portfolioData';
 

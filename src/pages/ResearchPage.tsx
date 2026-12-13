@@ -1,22 +1,9 @@
-import { useState } from 'react';
-import { BookOpen, Check, Copy, Download, ExternalLink, FileCheck2 } from 'lucide-react';
+import { BookOpen, ExternalLink, FileCheck2 } from 'lucide-react';
 import { PageHeader } from '../components/PageHeader';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
-import { downloadResearchPaperPdf } from '../utils/pdfGenerator';
 
 export function ResearchPage() {
   const { research } = PORTFOLIO_DATA;
-  const [copiedBib, setCopiedBib] = useState(false);
-
-  const handleCopyBibtex = async () => {
-    try {
-      await navigator.clipboard.writeText(research.bibtexPlaceholder);
-      setCopiedBib(true);
-      window.setTimeout(() => setCopiedBib(false), 2000);
-    } catch {
-      // Clipboard fallback ignored if blocked
-    }
-  };
 
   return (
     <>
